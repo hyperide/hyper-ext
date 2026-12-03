@@ -1,0 +1,31 @@
+{
+  "source_repository": "https://git.hyperide.ai/ultrabricks/tg-cli",
+  "source_commit": "589fe6399f403d178d62cb3f71b4ade276cc1257",
+  "source_pr": "https://git.hyperide.ai/ultrabricks/tg-cli/pulls/155",
+  "merged_at": "2026-07-05T13:16:42+03:00",
+  "capture_timestamp": null,
+  "notes": "Two empty images share one layout. Capture timestamps are unknown; the commit date is not a capture date. Originals copied byte-for-byte.",
+  "fixtures": [
+    {
+      "name": "vscode-busy-content-1.png",
+      "bytes": 564752,
+      "sha256": "6cea63dbc64f2a805789cf7b4aceffde21117b8cf8dbcaad09f92b6f20387b6d"
+    },
+    {
+      "name": "vscode-empty-watermark-1.png",
+      "bytes": 251384,
+      "sha256": "467ce88132d4f14a5b955111bbe278392ba11cbb58a49b7e5296f44f9729db8e"
+    },
+    {
+      "name": "vscode-empty-watermark-2.png",
+      "bytes": 162094,
+      "sha256": "af43439ee31347d3fdfa2259cb447bf76d2f90805b5849284c89313793e073b2"
+    }
+  ],
+  "template": {
+    "source": "vscode-empty-watermark-2.png",
+    "source_roi": [1200, 560, 1800, 1160],
+    "method": "grayscale < 16; crop nonzero bounds [1244,603,1744,1111]; INTER_AREA resize binary mask to 128x128; multiply by 255",
+    "sha256": "a208c5371be62af81b63136f381a415bf26b1af97dcfb4c65d85867094b189c9"
+  }
+}

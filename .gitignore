@@ -100,3 +100,6 @@ agent-scratch/
 # Agent-generated architecture visualization (docs/master-diagram). Machine-local, never committed.
 docs/master-diagram/
 /.build/
+
+# Local screenshot-proof verification environment
+/.screenshot-proof-venv/

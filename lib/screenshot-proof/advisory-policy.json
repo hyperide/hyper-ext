@@ -1,0 +1,5 @@
+{
+  "policy_api": "review-photo-policy/v1",
+  "advisory_modules": ["selection-highlight"],
+  "message": "If a HyperCanvas element is selected, its blue selection outline must be visible. Inspect the real render before claiming success. A selection outside the canvas, such as a file or editor text, has no canvas outline to show."
+}
