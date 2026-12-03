@@ -71,7 +71,7 @@ const App = () => (
           <TooltipProvider>
             <Toaster />
             <Sonner />
-            <BrowserRouter>
+            <BrowserRouter useTransitions={false}>
               <Suspense fallback={<PageLoading />}>
                 <Routes>
                   {/* Public routes */}
